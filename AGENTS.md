@@ -74,3 +74,6 @@ Lo mismo aplica a CSS: las declaraciones de una regla van juntas, sin línea vac
 
 ## Antes de entregar
 - Ejecuta `npm run lint`, `npm run build` y `npm run format:check`, e informa del resultado real.
+
+## Imágenes vectoriales
+- Usa archivos `.svg` (en `portfolio/src/assets/`) e impórtalos. No escribas `<svg>` ni rutas vectoriales dentro del TSX o el CSS.

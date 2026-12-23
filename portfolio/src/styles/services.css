@@ -1,0 +1,193 @@
+.services-root {
+  overflow-x: clip;
+}
+
+.services-page {
+  max-width: 860px;
+}
+
+.services-page section {
+  padding: 50px 0;
+}
+
+.services-page .services-hero {
+  position: relative;
+  padding: 80px 0;
+}
+
+.services-hero h1 {
+  font-size: clamp(42px, 9vw, 72px);
+  line-height: 1.05;
+  margin-bottom: 12px;
+}
+
+.services-hero .btn {
+  margin-top: 24px;
+}
+
+.services-brand {
+  font-family: "Doto", sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+  color: var(--color-header-text);
+  text-decoration: none;
+}
+
+.services-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.portfolio-link {
+  color: var(--color-header-text);
+}
+
+.include-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+  padding: 0;
+  list-style: none;
+}
+
+.include-grid li > div,
+.include-card {
+  height: 100%;
+}
+
+.include-card {
+  padding: 20px;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: 14px;
+  transition: border-color 0.2s ease;
+}
+
+.include-card:hover {
+  border-color: var(--color-card-border-hover);
+}
+
+.quote-card {
+  padding: 28px;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  border-radius: 18px;
+  box-shadow: 0 20px 50px var(--color-project-shadow);
+}
+
+.quote-card .form-check-input {
+  background-color: transparent;
+  border-color: var(--color-card-border-hover);
+}
+
+.quote-card .form-check-input:checked {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.quote-card .form-check-input:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px var(--color-glow);
+}
+
+.stepper {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 16px;
+  border: 1px solid var(--color-card-border-hover);
+  border-radius: 999px;
+}
+
+.stepper button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--color-text);
+  font-size: 1.4rem;
+}
+
+.stepper button:hover:not(:disabled) {
+  background: var(--color-accent);
+  color: var(--color-on-accent);
+}
+
+.stepper button:disabled {
+  color: var(--color-text-faint);
+}
+
+.stepper output {
+  min-width: 48px;
+  text-align: center;
+  font-family: "Doto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.quote-total {
+  margin-top: 24px;
+  font-size: 1.25rem;
+}
+
+.quote-total strong {
+  display: block;
+  font-family: "Doto", sans-serif;
+  font-size: 44px;
+  color: var(--color-accent);
+}
+
+.separate-title {
+  margin: 32px 0 12px;
+  font-family: "Doto", sans-serif;
+  font-size: 24px;
+}
+
+.highlight-grid {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.highlight-grid p {
+  margin: 8px 0 0;
+}
+
+.include-icon {
+  display: block;
+  width: 32px;
+  height: 32px;
+  margin-bottom: 12px;
+  background-color: var(--color-accent);
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: contain;
+}
+
+.icon-sections {
+  mask-image: url("../assets/icons/sections.svg");
+}
+
+.icon-devices {
+  mask-image: url("../assets/icons/devices.svg");
+}
+
+.icon-theme {
+  mask-image: url("../assets/icons/theme.svg");
+}
+
+.icon-chat {
+  mask-image: url("../assets/icons/chat.svg");
+}
+
+.icon-image {
+  mask-image: url("../assets/icons/image.svg");
+}
+
+.icon-spark {
+  mask-image: url("../assets/icons/spark.svg");
+}
+
+.icon-review {
+  mask-image: url("../assets/icons/review.svg");
+}

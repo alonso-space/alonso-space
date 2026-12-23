@@ -147,3 +147,9 @@ vite.config.ts.timestamp-*
 
 # Turbo Repo
 .turbo
+
+# Parches locales
+*.patch
+
+# Notas privadas
+*.local.md

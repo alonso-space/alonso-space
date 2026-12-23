@@ -5,4 +5,10 @@ export default defineConfig({
   base: process.env.DEPLOY_TARGET === "cloudflare" ? "/" : "/alonso-space/",
 
   plugins: [react()],
+
+  build: {
+    rolldownOptions: {
+      input: ["index.html", "servicios/index.html"],
+    },
+  },
 });
